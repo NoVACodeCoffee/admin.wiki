@@ -22,3 +22,6 @@
 * Check snacks as restocking for Inkers may be needed. 
 * Make sure Patio Door is locked. if not locked by 12:30, work with Alison/Abbie to get it locked.
 * Please call/text Alison or Abbie when you are leaving to confirm door is locked. We won't be posting their numbers here since this is an open repository.
+
+## Nice to Have
+* Use the sign-in sheet to send a follow-up "Nice to See You" on Meetup.com
