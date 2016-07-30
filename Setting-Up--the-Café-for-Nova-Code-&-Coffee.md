@@ -4,6 +4,7 @@
 * Print out a [sign-in sheet](https://github.com/NoVACodeCoffee/meetup_signage/blob/master/Nova_Code_n_Coffee_signin_sheet.pdf) and ask attendees to sign-in.
 * Suggested Table layout
 ![](http://i.imgur.com/m3xUeGh.png)
+* Setup snack tables and put snack stacks outside the Cafe for Inkers
 * Place all the sauce and seasoning caddies under the mail cart.
 * layout extension cords however you see fit so all the tables have access
 * layout coffee mugs
@@ -19,9 +20,10 @@
 
 ## After
 * Clean up and put everything back as it was found from the setup steps.
+* Bring snacks stacks back into cafe and put snack tables away.
 * Check snacks as restocking for Inkers may be needed. 
 * Make sure Patio Door is locked. if not locked by 12:30, work with Alison/Abbie to get it locked.
-* Please call/text Alison or Abbie when you are leaving to confirm door is locked. We won't be posting their numbers here since this is an open repository.
+* Please call/text Nathan or Kalimar when you are leaving to confirm door is locked. We won't be posting their numbers here since this is an open repository.
 
 ## Nice to Have
 * Use the sign-in sheet to send a follow-up "Nice to See You" on Meetup.com
