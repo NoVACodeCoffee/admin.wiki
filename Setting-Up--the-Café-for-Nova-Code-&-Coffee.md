@@ -14,7 +14,7 @@
 * Lead the attendants a standup at 9:15.
     * Offer the opportunity for folks to announce anything they like, talk about what they're working on, their name, etc.
     * Remind visitors about Inkers at work and be respectful.
-    * We have a slack channel in the DCTechSlack Room.
+    * We have a slack channel in the DCTech Slack. You can invite yourself from novacodecoffee.com
     * Make general announcement: We have coffee mugs, coffee, and snacks you have use. Sodas and candy are around the corner. 
     * Ask attendees to make sure they add their names to the sign-in sheet.
 * Ask folks to help pick up at the end of the meeting.
