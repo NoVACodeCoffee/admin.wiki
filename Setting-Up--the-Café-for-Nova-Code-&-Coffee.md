@@ -17,7 +17,8 @@
     * We have a slack channel in the DCTech Slack. You can invite yourself from novacodecoffee.com
     * Make general announcement: We have coffee mugs, coffee, and snacks you have use. Sodas and candy are around the corner. 
     * Ask attendees to make sure they add their names to the sign-in sheet.
-* Ask folks to help pick up at the end of the meeting.
+    * Mention sponsors: CustomInk and...   
+    * Ask folks to help pick up at the end of the meeting.
 
 ## After
 * Clean up and put everything back as it was found from the setup steps.
