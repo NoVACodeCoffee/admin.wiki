@@ -12,4 +12,4 @@ We have plenty of free coffee available. We also have soda and snack machines. B
 
 When you get here you can come in via the patio. Don't be scared by the metal gate and sign. It's accessible via the outside stairs near True Food. There is a parking garage next door for those coming by vehicle. And, there is a walkway to the patio on the 3rd floor of the garage nearest moms organic market. Also, Dunn Loring is close if you want to travel via metro.
 
-Hope Everyone is looking forward to Saturday's Code and Coffee
+See you tomorrow!
