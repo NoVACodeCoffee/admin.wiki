@@ -17,7 +17,9 @@
     * We have a slack channel in the DCTech Slack. You can invite yourself from novacodecoffee.com
     * Make general announcement: We have coffee mugs, coffee, and snacks you have use. Sodas and candy are around the corner. 
     * Ask attendees to make sure they add their names to the sign-in sheet.
-    * Mention sponsors: CustomInk and...   
+    * Mention sponsors
+        * CustomInk (provides the space, coffe and snacks).
+        * Radius Networks (helps pay for our Meetup page)
     * Ask folks to help pick up at the end of the meeting.
 
 ## After
