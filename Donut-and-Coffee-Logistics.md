@@ -3,7 +3,7 @@ We've had best results ordering coffee from [Northside Social](http://northsides
 
 Call them a couple days before the event 703-465-0145. 
 
-If you expect 30-50 people request 3 vacuum pots with half-and-half and sweetners, stirrers and cups
+If you expect 30-50 people request 3 vacuum pots with half-and-half and sweeteners, stirrers and cups
 
 You will need to pay for this and then request reimbursement from someone. Unless you just want to pay for it. LOL
 
