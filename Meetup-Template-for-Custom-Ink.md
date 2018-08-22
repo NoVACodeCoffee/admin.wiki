@@ -1,6 +1,6 @@
 Hi there coffee lover,
 
-Code and Coffee is a simple concept. Bring your laptop and ideas, we'll provide the coffee and tea. Here's how it works:
+Nova Code and Coffee is an inclusive, informal, co-working session. People of all skill levels are invited. The concept is simple, bring a laptop and ideas, we'll provide the coffee and tea. Here's how it works:
 
 1. At 9:15 everyone introduces themselves and briefly describes what brought them to Code & Coffee today (project, homework, networking, etc)
 
@@ -15,3 +15,8 @@ Sponsored by:
 CustomInk (http://customink.com/) provides the space, coffee and tea.
 
 FullStack Labs (https://fullstacklabs.co/) and Mapbox (https://mapbox.com) provides some delicious treats.
+
+
+We value the participation of each member of the community and want all attendees to have an enjoyable and fulfilling experience. To make clear what is expected, all delegates/attendees, organizers, and volunteers at any Nova Code & Coffee events are required to conform to our Code of Conduct (https://github.com/NoVACodeCoffee/admin/blob/master/code-of-conduct.md).
+
+Disclaimer: The first 60 people will get seats, we can't guarantee seats for the rest! Usually 30-50% shows up so don't cancel your RSVPs just yet :D
