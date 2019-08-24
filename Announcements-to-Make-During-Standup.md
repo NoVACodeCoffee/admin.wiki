@@ -17,6 +17,7 @@ Lead standup at 9:15
   * Fullstack labs (provides donuts) - they're hiring
   * Excella (provides the space also) - they're hiring
   * Mapbox (provides coffee)
+* Mention that we have a code of conduct which is posted on our website, Meetup and on Github org.
 * Ask folks to help pick up at the end of the meeting.
   * Custom Ink
     * Ask to please wash out the mugs, but we can take care of any mugs that get left.
